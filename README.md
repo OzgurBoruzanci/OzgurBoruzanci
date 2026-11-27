@@ -1,65 +1,70 @@
-# Hello 👋, I'm Özgür Boruzancı
-### Game Developer & Backend Enthusiast
+<div align="center">
 
-I am a software developer with a strong focus on **Multiplayer Game Development** and **Real-time Systems**. I specialize in bridging high-performance backend architectures with immersive game experiences across **VR, PC, and Mobile** platforms.
+# Özgür Boruzancı
+### Unity Game Developer · Multiplayer, VR & Simulation
+
+[![Portfolio](https://img.shields.io/badge/▶_Play_my_portfolio-ozgurboruzanci.github.io-3ee6c1?style=for-the-badge)](https://ozgurboruzanci.github.io)
+[![Steam](https://img.shields.io/badge/Steam-Swinging_Pier_Clean_Simulator-171a21?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/5109520/Swinging_Pier_Clean_Simulator)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%C3%B6zg%C3%BCr-boruzanc%C4%B1-188005226/)
+
+</div>
 
 ---
 
-### 🛠 Tech Stack
+## 🎮 Latest release
 
-**Game Development (Unity Engine)**
+<a href="https://store.steampowered.com/app/5109520/Swinging_Pier_Clean_Simulator">
+  <img src="https://raw.githubusercontent.com/OzgurBoruzanci/OzgurBoruzanci.github.io/main/img/sp_header.jpg" alt="Swinging Pier Clean Simulator" width="460">
+</a>
+
+**[Swinging Pier Clean Simulator](https://store.steampowered.com/app/5109520/Swinging_Pier_Clean_Simulator)** — a co-op cleaning game on Steam (Early Access, Nov 2026). Swing between skyscrapers on a scaffold, wash grime away with foam and pressure washers, and try not to knock your teammates off.
+Designed, programmed and released **solo** (started May 2026).
+
+- Online co-op for up to 4 players, proximity voice chat, Red vs Blue 2v2 mode with ranked ladder and leaderboards
+- Car-wash business loop, driving, economy, bills, shops and save slots
+- Kinematic scaffold physics, vehicles, NPC traffic, day/night cycle and weather
+- Localized into 10 languages · [free demo available](https://store.steampowered.com/app/5249760)
+
+---
+
+## 🚀 What I do
+
+- **🌐 Multiplayer** — real-time sync and client–server architectures with Mirror, Photon Fusion, Riptide and SignalR
+- **🥽 VR & simulation** — interaction systems, world-space UI and process simulation for industrial training and digital twins
+- **🎮 Gameplay systems** — inventory, save/load, economy, vehicles, NPCs, UI
+- **⚙️ Backend basics** — Go and .NET services, REST APIs
+- **🧩 Clean architecture** — Observer, State Machine, event-driven design
+
+### 🛠 Tech stack
 <p align="left">
   <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" />
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Photon_Fusion-000000?style=for-the-badge&logo=photon&logoColor=white" />
   <img src="https://img.shields.io/badge/Mirror-FF4F00?style=for-the-badge&logo=unity&logoColor=white" />
-  <img src="https://img.shields.io/badge/VR_Development-2A2A2A?style=for-the-badge&logo=oculus&logoColor=white" />
-</p>
-
-**Backend & Real-time Communications**
-<p align="left">
+  <img src="https://img.shields.io/badge/Photon_Fusion-000000?style=for-the-badge&logo=photon&logoColor=white" />
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=.net&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=.net&logoColor=white" />
   <img src="https://img.shields.io/badge/SignalR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-</p>
-
-**Education & Familiarity**
-<p align="left">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
 ---
 
-### 🚀 Professional Experience & Skills
-* **🌐 Multiplayer Specialist:** Experienced in building real-time multiplayer systems using **Photon Fusion**, **Mirror**, and **SignalR**.
-* **🥽 Multi-Platform:** Developed both **Singleplayer** and **Multiplayer** games for **VR**, **PC**, and **Mobile**.
-* **⚙️ Backend & Systems:** Skilled in building backend logic with **Go** and **.NET**.
-* **🎓 Continuous Learning:** Completed professional training in **JavaScript**, **Flutter**, and **Dart**.
+## 📂 Selected work
+
+| Project | What I did |
+|---|---|
+| [**Swinging Pier Clean Simulator**](https://store.steampowered.com/app/5109520/Swinging_Pier_Clean_Simulator) | Solo-developed co-op game on Steam |
+| [**Workshop Wonders**](https://store.steampowered.com/app/3118040/Hardware_Store__Workshop_Simulator/) (SuperWolf) | Core mechanics for a hardware store & workshop simulator |
+| **VR training & digital twin** (UnoPro Consulting) | VR interaction systems, world-space UI, process simulation |
+| **MMORPG client** | Client side: animation, UI, real-time client–server messaging |
+| [**Match-3**](https://github.com/OzgurBoruzanci/Match-3-Game-Mechanic) · [**Arcade-Idle**](https://github.com/OzgurBoruzanci/Arcade-Idle) · [**Fill-In-3D**](https://github.com/OzgurBoruzanci/Fill-In-3D-Clone) | Unity gameplay prototypes (mechanics, UI, animation) |
+| [**MiniPOS API**](https://github.com/OzgurBoruzanci/minipos-api) | Payment gateway simulation in Go |
 
 ---
 
-### 📂 Featured Projects & Contributions
-* **Multiplayer Project (Photon Fusion):** Developed core networking logic and sync systems for a PC/VR title.
-* **Go Backend (MiniPOS):** Engineered a high-performance backend architecture for retail systems.
-* **VR Training Simulation:** Created immersive job training modules for Meta Quest using Unity.
+## 📫 Contact
 
----
+[ozgurboruzanc@gmail.com](mailto:ozgurboruzanc@gmail.com) · [LinkedIn](https://www.linkedin.com/in/%C3%B6zg%C3%BCr-boruzanc%C4%B1-188005226/) · [Portfolio](https://ozgurboruzanci.github.io)
 
-### 📈 GitHub Analytics
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=OzgurBoruzanci&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true" alt="GitHub Stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=OzgurBoruzanci&layout=compact&theme=tokyonight" alt="Top Langs" height="175" />
-</p>
-
----
-
-### 📫 Connect with Me
-<p align="left">
-  <a href="https://www.linkedin.com/in/%C3%B6zg%C3%BCr-boruzanc%C4%B1-188005226/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:ozgurboruzanc@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
----
-*“Turning complex logic into seamless experiences, from server-side to the game-loop.”*
+<sub>🇹🇷 İstanbul'dan Unity ile oyun geliştiriyorum. Portfolyomu oyun olarak gezebilirsin: **[ozgurboruzanci.github.io](https://ozgurboruzanci.github.io)**</sub>
